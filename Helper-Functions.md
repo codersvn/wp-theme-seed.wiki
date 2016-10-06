@@ -28,12 +28,3 @@ echo view('folder.file', ['key' => 'value'])
 ```
 [https://laravel.com/docs/5.3/blade](https://laravel.com/docs/5.3/blade)
 
-### Send mail
-```
-$user   = get_user_by('ID', 1);
-Mail::send('emails.reminder', ['user' => $user], function ($m) use ($user)
-    $m->from('hello@vicoders.com', 'Your Application');
-
-    $m->to($user->user_email)->subject('Your Reminder!');
-});
-```
