@@ -2,8 +2,21 @@
 ### Glulp Tasks
 #### Biên dịch CSS
 
-> file /assets/css/scss/app.scss sẽ được tự động biên dịch bằng gulp-sass ra file app.css ở thư mục /dist
+> file /assets/css/scss/app.scss sẽ được biên dịch bằng gulp-sass ra file app.css ở thư mục /dist
 
 ```
 gulp sass
+```
+#### Biên dịch CSS
+
+> file /assets/js/browserify sẽ được biên dịch bằng gulp-browserify ra file /dist/app.js
+
+```
+gulp browserify
+```
+
+> tất cả các file trong thư mục /assets/js/scripts sẽ được gộp lại ra file /dist/scripts.js
+
+```
+gulp browserify
 ```
