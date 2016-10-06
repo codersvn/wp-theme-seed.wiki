@@ -18,5 +18,5 @@ gulp browserify
 > tất cả các file trong thư mục /assets/js/scripts sẽ được gộp lại ra file /dist/scripts.js
 
 ```
-gulp browserify
+gulp scripts
 ```
