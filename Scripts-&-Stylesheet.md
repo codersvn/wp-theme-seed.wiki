@@ -1,5 +1,17 @@
 ### Tất cả các file scripts và stylesheet được để trong thư mục /dist
 ### Glulp Tasks
+
+> Chạy các task tại cửa sổ dòng lệnh ở thư mục template 
+
+#### Để thực hiện tất cả các task
+```
+gulp
+```
+#### Để watch sự thay đổi của các file
+```
+gulp watch
+```
+
 #### Biên dịch CSS
 
 > file /assets/css/scss/app.scss sẽ được biên dịch bằng gulp-sass ra file app.css ở thư mục /dist
