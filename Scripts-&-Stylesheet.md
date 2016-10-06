@@ -14,4 +14,8 @@ module.exports = function() {
         .pipe(sass().on('error', sass.logError))
         .pipe(gulp.dest('./dist'));
 }
-``
+```
+ **Command**
+```
+gulp sass
+```
