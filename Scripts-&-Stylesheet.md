@@ -1,7 +1,7 @@
 ### Tất cả các file scripts và stylesheet được để trong thư mục /dist
 ### Glulp Tasks
 
-> Chạy các task tại cửa sổ dòng lệnh ở thư mục template 
+> Chạy các task trong cửa sổ command line tại thư mục theme 
 
 #### Để thực hiện tất cả các task
 ```
