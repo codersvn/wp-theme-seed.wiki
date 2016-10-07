@@ -17,4 +17,6 @@ TestModel::get();
 // lấy các recode có điều kiện
 TestModel::where('column', 'value')->get();
 ```
-### Eloquent Relationships [Laravel Eloquent Relationships](https://laravel.com/docs/5.1/eloquent-relationships)
+### Eloquent Relationships 
+
+[Laravel Eloquent Relationships](https://laravel.com/docs/5.1/eloquent-relationships)
