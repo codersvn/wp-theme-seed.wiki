@@ -5,7 +5,7 @@
 
 #### Để thực hiện tất cả các task
 ```
-gulp
+gulp build
 ```
 #### Để watch sự thay đổi của các file
 ```
